@@ -1,0 +1,5 @@
+{
+  "name": "StripeSecret Illusion Generator",
+  "description": "Create optical illusions with hidden numbers or text buried within high-contrast horizontal stripes. Visible when viewed from an angle or shaken.",
+  "requestFramePermissions": []
+}
